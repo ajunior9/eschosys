@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Form</title>
+</head>
+<body>
+    <table style="width: 800px;">
+        <caption><h2>Student Registration form</h2></caption>
+        <form action="" method="post" autocomplete="off">
+        <tr>
+            <td> <label for="">Roll No:</label></td>
+            <td><input type="number" style="width: 351px;"></td>
+        </tr>
+        <tr>
+            <td><label for="">Student Name:</label></td>
+            <td><input type="text"placeholder="Enter student name">-<input type="text" placeholder="Enter Student Last Name"></td>
+        </tr>
+        <tr>
+            <td><label for="">Father's Name: </label></td>
+            <td><input type="text" style="width: 351px;"></td>
+        </tr>
+        <tr>
+            <td><label for="">Date of Birth:</label></td>
+            <td><input type="text" placeholder="Day" style="width: 51px;">- <input type="text" placeholder="Month" style="width: 51px;">- <input type="text" placeholder="Year" style="width: 100px;"><i>(DD-MM-YYYY)</i></td>    
+        </tr>
+        <tr>
+            <td><label for="">Mobile No:</label></td>
+            <td><input type="text" value="+91" style="width: 40px;" >- <input type="text" style="width: 295px;"></td>
+        </tr>
+        <tr>
+            <td><label for="">Email Id:</label></td>
+            <td><input type="email" style="width: 351px;"></td>
+        </tr>
+        <tr>
+            <td><label for="">Gender :</label></td>
+            <td><input type="radio" name="gender" value="male"> Male <input type="radio" name="gender" value="female"> Female</td>
+        </tr>
+        <tr>
+            <td><label for="">Password:</label></td>
+            <td><input type="password" style="width: 351px;"></td>
+        </tr>
+        <tr>
+            <td><label for="">Department:</label></td>
+            <td><input type="checkbox">CSE <input type="checkbox">IT <input type="checkbox">ECE <input type="checkbox">Civil <input type="checkbox"> Mech</td>
+        </tr>
+        <tr>
+            <td><label for="">Courses :</label></td>
+            <td><select name="courses" id="courses">
+                <option value="">----------------------------Select Course-----------------------------</option>
+                <option value="B.Tech">HND</option>
+                <option value="B.Tech">B.Tech</option>
+                <option value="M.Tech">M.Tech</option>
+                <option value="PhD">PhD</option>
+            </select></td>
+        </tr>
+        <tr>
+            <td><label for="">Student Photo :</label></td>
+            <td><input type="file"></td>
+        </tr>
+        <tr>
+            <td><label for="">City:</label></td>
+            <td><input type="text" style="width: 351px;"></td>
+        </tr>
+        <tr><td>Address:</td>
+        <td><textarea rows="4" cols="45"></textarea></td>
+        </tr>
+        <tr>
+            <td colspan="2" style="text-align: center;"><input type="submit" value="Register"></td>
+        </tr>
+        </form>
+    </table>
+</body>
+</html>

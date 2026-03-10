@@ -1,0 +1,26 @@
+
+.nav-bar{
+    background-color: #1d78d3;
+    font-family: "Sofia", sans-serif;
+}
+.border{
+    display: flex;
+    margin: 20px;
+    /* background-color: aqua; */
+    
+}
+
+.borderq{
+    display: flex;
+    margin: 20px;
+    background-color: bisque;
+    
+}
+
+
+.primaryColor{
+    background-color: #2b89e7;
+}
+.secondaryColor{
+    background-color: #d9e3ec;
+}
